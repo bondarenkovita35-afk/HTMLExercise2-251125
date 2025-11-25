@@ -1,0 +1,8 @@
+/* ID-selektor börjar alltid med #  */
+/* Denna stil gäller ENDAST för element som har id="small" */
+
+#small {
+    font-size: 9px;    /* Gör texten mycket liten */
+    color: blue;       /* Färgar texten blå (extra så du ser skillnad) */
+    padding: 5px;      /* Lite inre marginal */
+}
