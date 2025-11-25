@@ -1,0 +1,17 @@
+/* Tar bort punkterna från listorna */
+.fa-list, .bx-list {
+    list-style: none; /* Ingen standard-liststil */
+    padding: 0;       /* Tar bort standardpadding */
+}
+
+/* Stil för list-items så det ser snyggt ut */
+.fa-list li, .bx-list li {
+    font-size: 20px;      /* Gör texten större */
+    margin: 10px 0;       /* Avstånd mellan raderna */
+}
+
+.fa-list i, .bx-list i {
+    margin-right: 10px;   /* Lite rum mellan ikon och text */
+    font-size: 22px;      /* Lite större ikoner */
+    color: darkblue;      /* Färg på ikonerna */
+}

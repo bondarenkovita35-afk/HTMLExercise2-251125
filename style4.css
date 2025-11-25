@@ -1,0 +1,29 @@
+/* Grundstil för alla kort */
+.card {
+    display: inline-block;      /* Gör så att flera kort kan stå bredvid varandra */
+    width: 50px;                /* Kortets bredd */
+    height: 80px;               /* Kortets höjd */
+    position: relative;         /* Krävs ofta för positionering inuti */
+    border: 1px solid blue;     /* Standard-border (kommer att ändras i andra klasser) */
+    text-align: center;         /* Centrerar texten horisontellt */
+    line-height: 80px;          /* Centrerar texten vertikalt */
+    border-radius: 5px;         /* Rundade hörn */
+    color: blue;                /* Standardfärg (ändras av red/black) */
+    font-size: 24px;            /* Lite större text för kortsymbolen */
+}
+
+/* ===========================
+   Extra klass för röda kort
+   =========================== */
+.redcard {
+    color: red;                 /* Text i rött */
+    border-color: red;          /* Ram i rött */
+}
+
+/* ===========================
+   Extra klass för svarta kort
+   =========================== */
+.blackcard {
+    color: black;               /* Text i svart */
+    border-color: black;        /* Ram i svart */
+}

@@ -1,0 +1,10 @@
+body { /* Hela sidan (body-elementet) */
+  background-image: url("https://aspcodeprod.blob.core.windows.net/school-dev/4907157.jpg"); /* Hämtar bilden */
+  background-repeat: no-repeat; /* Bilden upprepas inte */
+  background-size: contain; /* Bilden anpassas för att synas helt */
+
+}
+.grad { /* En div med gradient */
+  height: 100px; /* Höjd */
+  background-image: linear-gradient(red, yellow); /* Från röd till gul */
+}

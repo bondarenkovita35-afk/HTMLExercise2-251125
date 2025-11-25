@@ -1,0 +1,8 @@
+/* 
+   Här skapar vi en klass som ger blå bakgrund.
+   Alla element som får class="b-blue" kommer få blå bakgrund.
+*/
+
+.b-blue {
+    background: blue;
+}
