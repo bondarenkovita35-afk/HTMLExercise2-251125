@@ -1,0 +1,6 @@
+/* 2. Vi använder Google-fonten för klassen .myTitle */
+.myTitle {
+    font-family: 'Poppins', sans-serif; /* Den importerade fonten */
+    font-size: 40px; /* Extra snygg storlek */
+    color: darkblue; /* Färg (valfri) */
+}
