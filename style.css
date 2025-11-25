@@ -1,0 +1,8 @@
+body { /* Hela sidan (body-elementet) */
+  background-color: blue; /* Gör bakgrunden blå */
+  font-family: sans-serif; /* Gör så att all text använder sans-serif */
+}
+
+h1 { /* Väljer alla H1-rubriker */
+  color: red; /* Gör rubriken röd */
+}
